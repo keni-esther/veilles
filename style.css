@@ -1,0 +1,23 @@
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: aliceblue;
+    color: #333;
+    padding: 20px;
+}
+
+header{
+    text-align: center;
+    background: #9f1fb8;
+    color: white;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+section{
+    background: white;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(35, 20, 11, 0.826);
+}
